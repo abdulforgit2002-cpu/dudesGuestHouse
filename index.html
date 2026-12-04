@@ -432,14 +432,6 @@
     <div class="container-fluid bg-light overflow-hidden px-lg-0">
         <div class="container contact px-lg-0">
             <div class="row g-0 mx-lg-0">
-
-                
-
-                
-
-
-
-
                 <div class="col-lg-8 contact-text py-5 wow fadeIn" data-wow-delay="0.3s">
                     <div class="p-lg-5 ps-lg-0">
                         <p class="fs-4 font-dancing-script text-primary mb-0">Contact</p>
@@ -495,48 +487,6 @@
                         <!-- FORM END -->
                     </div>
                 </div>
-                <!-- <div class="col-lg-8 contact-text py-5 wow fadeIn" data-wow-delay="0.3s">
-                    <div class="p-lg-5 ps-lg-0">
-                        <p class="fs-4 font-dancing-script text-primary mb-0">Contact</p>
-                        <h1 class="display-4 mb-4">Get in Touch Today</h1>
-                        <p class="fs-4">We'd love to hear from you! Whether you're planning a relaxing getaway, enquiring about accommodation, or need assistance with your stay, the DUDES Guest House team is here to help. Get in touch with us and let us make your Zanzibar experience special.</p>
-                        <div class="row g-3">
-                            <div class="col-sm-6 control-group">
-                                <div class="form-floating">
-                                    <input type="text" class="form-control" id="name" placeholder="Your Name" />
-                                    <label for="name">Your Name</label>
-                                </div>
-                            </div>
-                            <div class="col-sm-6 control-group">
-                                <div class="form-floating">
-                                    <input type="email" class="form-control" id="email" placeholder="Your Email" />
-                                    <label for="email">Your Email</label>
-                                </div>
-                            </div>
-                            <div class="col-sm-6 control-group">
-                                <div class="form-floating">
-                                    <input type="text" class="form-control" id="mobile" placeholder="Mobile" />
-                                    <label for="mobile">Mobile</label>
-                                </div>
-                            </div>
-                            <div class="col-sm-6 control-group">
-                                <div class="form-floating">
-                                    <input type="text" class="form-control" id="subject" placeholder="Subject" />
-                                    <label for="subject">Subject</label>
-                                </div>
-                            </div>
-                            <div class="col-12 control-group">
-                                <div class="form-floating">
-                                    <textarea style="height: 165px" class="form-control" id="message" placeholder="Message"></textarea>
-                                    <label for="message">Leave a message here</label>
-                                </div>
-                            </div>
-                            <div class="col-12">
-                                <button class="btn btn-primary py-3 px-5">Send Message</button>
-                            </div>
-                        </div>
-                    </div>
-                </div> -->
                 <div class="col-lg-4 pe-lg-0" style="min-height: 400px;">
                     <div class="position-relative h-100">
                         <iframe class="position-absolute w-100 h-100" style="object-fit: cover;"
@@ -688,13 +638,35 @@
                         </div>
                     </div>
                 </div>
+                
+
+
+
                 <div class="col-lg-3 col-md-6">
                     <h4 class="text-white mb-4">Newsletter</h4>
                     <p>Stay connected with DUDES Guest House! Subscribe to our newsletter for the latest updates, special offers, travel inspiration, and exciting news from beautiful Zanzibar.</p>
-                    <div class="position-relative">
-                        <input class="form-control border-0 w-100 py-3 ps-4 pe-5" type="text" placeholder="Your email">
-                        <button type="button" class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2">SignUp</button>
-                    </div>
+                    
+                    <!-- NEWSLETTER FORM START -->
+                    <form action="https://formsubmit.co/dudesguesthouse.lodge@gmail.com" method="POST">
+                        <!-- FormSubmit Settings -->
+                        <input type="hidden" name="_subject" value="New Newsletter Subscriber - Dudes Guest House">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="_url" value="https://dudesguesthouse.vercel.app/">
+                        
+                        <div class="position-relative">
+                            <input class="form-control border-0 w-100 py-3 ps-4 pe-5" 
+                                type="email" 
+                                name="email" 
+                                placeholder="Your email" 
+                                required>
+                            <button type="submit" 
+                                    class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2">
+                                SignUp
+                            </button>
+                        </div>
+                    </form>
+                    <!-- NEWSLETTER FORM END -->
                 </div>
             </div>
         </div>
