@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Room Details | DUDES Guest House</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="DUDES Guest House, Room Details, Jambiani, Zanzibar">
+    <meta name="description" content="View details of your selected room at DUDES Guest House.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="https://res.cloudinary.com/djczmay2i/image/upload/v1795867671/logo_basic_yuw88f.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost&family=Yeseva+One&family=Dancing+Script&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Libraries -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+
+    <!-- Bootstrap and Template CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(10, 46, 36, .78), rgba(10, 46, 36, .78)), url("img/Bawe Island Resort, Zanzibar__Located offshore….jpeg");
+            background-position: center;
+            background-size: cover;
+            padding: 110px 0;
+            margin-bottom: 0;
+        }
+        .page-header h1 { color: #fff; }
+        .page-header .breadcrumb-item, .page-header .breadcrumb-item a { color: #fff; text-decoration: none; }
+        .page-header .breadcrumb-item.active { color: #d4af37; }
+        
+        .room-img { height: 500px; object-fit: cover; border-radius: 10px; }
+        .room-features li { margin-bottom: 10px; font-size: 1.1rem; }
+        .room-features i { color: #d4af37; margin-right: 10px; }
+    </style>
+</head>
+
+<body>
+
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+    <!-- Navbar Start -->
+    <div class="container-fluid p-0">
+        <nav class="navbar navbar-expand-lg navbar-dark px-lg-5">
+            <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+                <h1 class="mb-0 text-primary">DUDES Guest House</h1>
+            </a>
+            <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav mx-auto p-4 p-lg-0">
+                    <a href="index.html" class="nav-item nav-link">Home</a>
+                    <a href="about.html" class="nav-item nav-link">About</a>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Rooms</a>
+                        <div class="dropdown-menu m-0">
+                            <a href="rooms.html" class="dropdown-item">Rooms Grid</a>
+                            <a href="room-details.html" class="dropdown-item active">Room Details</a>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="nav-item nav-link">Contact</a>
+                </div>
+                <a class="btn btn-primary d-none d-lg-flex" href="https://wa.me/255773147812" target="_blank">Reservation</a>
+            </div>
+        </nav>
+    </div>
+    <!-- Navbar End -->
+
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header">
+        <div class="container text-center">
+            <h1 class="display-3 animated slideInDown" id="page-title">Room Details</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="rooms.html">Rooms</a></li>
+                    <li class="breadcrumb-item active" id="breadcrumb-title">Room Details</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+    <!-- Room Details Start -->
+    <div class="container-fluid py-6">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Image Column -->
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
+                    <img id="room-img" class="img-fluid w-100 shadow room-img" src="" alt="Room Image">
+                </div>
+                
+                <!-- Content Column -->
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.3s">
+                    <p class="fs-4 font-dancing-script text-primary mb-0">Accommodation</p>
+                    <h1 class="display-4 mb-3" id="room-name">Loading...</h1>
+                    
+                    <p class="mb-4 fs-5" id="room-desc">Loading room details...</p>
+                    
+                    <h4 class="mb-3">Room Amenities</h4>
+                    <ul class="list-unstyled room-features mb-4">
+                        <li><i class="fa fa-bed"></i> Comfortable Bedding</li>
+                        <li><i class="fa fa-bath"></i> Private Bathroom</li>
+                        <li><i class="fa fa-fan"></i> Air Conditioning</li>
+                        <li><i class="fa fa-wifi"></i> Free High-Speed Wi-Fi</li>
+                    </ul>
+                    
+                    <div class="d-flex align-items-center border-top pt-4">
+                        <h3 class="mb-0 me-4">Contact for Price</h3>
+                        <a href="" id="whatsapp-link" class="btn btn-primary py-3 px-5" target="_blank">
+                            <i class="fab fa-whatsapp me-2"></i> Book This Room
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Room Details End -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid footer bg-dark text-body py-5">
+        <div class="container py-4">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="text-white mb-4">DUDES Guest House</h4>
+                    <p class="mb-3">Discover a welcoming stay in Jambiani, Zanzibar.</p>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt text-primary me-3"></i> Jambiani, Zanzibar, Tanzania</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt text-primary me-3"></i> +255 773 147 812</p>
+                    <p class="mb-3"><i class="fa fa-envelope text-primary me-3"></i> dudesguesthouse.lodge@gmail.com</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-white mb-4">Quick Links</h4>
+                    <a class="btn btn-link" href="index.html">Home</a>
+                    <a class="btn btn-link" href="about.html">About Us</a>
+                    <a class="btn btn-link" href="rooms.html">Our Rooms</a>
+                    <a class="btn btn-link" href="contact.html">Contact Us</a>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; <a href="index.html">DUDES Guest House</a>. All Rights Reserved.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- Dynamic Room Data Script -->
+    <script>
+        // 1. Get the room parameter from the URL (e.g., ?room=room-01)
+        const urlParams = new URLSearchParams(window.location.search);
+        const roomId = urlParams.get('room');
+
+        // 2. Define the data for each room
+        const roomsData = {
+            'room-01': {
+                name: 'Room 01 - Standard',
+                desc: 'Explore a welcoming accommodation option for your stay in Jambiani. This room offers a comfortable bed, a private bathroom, and all the essential amenities you need for a relaxing Zanzibar getaway. Contact us to learn more about availability and pricing.',
+                img: 'img/SWAHILI BEACH - Updated 2026  Resort Reviews (Diani Beach, Kenya).jpeg'
+            },
+            'room-02': {
+                name: 'Room 02 - Deluxe',
+                desc: 'Find a comfortable place to unwind during your Zanzibar visit. Our Deluxe Room features extra space, beautiful local decor, and a relaxing atmosphere. It is perfect for couples or travellers seeking a bit more comfort. Contact our team for room information.',
+                img: 'img/Twiga Beach & Spa.jpeg'
+            },
+            'room-03': {
+                name: 'Room 03 - Sea View',
+                desc: 'Discover another accommodation option at DUDES Guest House. This room offers a wonderful view and a peaceful environment to enjoy your holiday. Get in touch to enquire about your preferred stay and let us help you plan a perfect trip.',
+                img: 'img/pride.jpeg'
+            }
+        };
+
+        // 3. Default to room-01 if no valid ID is found
+        const currentRoom = roomsData[roomId] || roomsData['room-01'];
+
+        // 4. Update the HTML elements with the room data
+        document.getElementById('page-title').innerText = currentRoom.name;
+        document.getElementById('breadcrumb-title').innerText = currentRoom.name;
+        document.getElementById('room-name').innerText = currentRoom.name;
+        document.getElementById('room-desc').innerText = currentRoom.desc;
+        document.getElementById('room-img').src = currentRoom.img;
+
+        // 5. Update the WhatsApp booking link dynamically
+        const waMessage = encodeURIComponent(`Hello DUDES Guest House, I am interested in booking the ${currentRoom.name}. Please provide me with more details and pricing.`);
+        document.getElementById('whatsapp-link').href = `https://wa.me/255773147812?text=${waMessage}`;
+    </script>
+
+</body>
+</html>
