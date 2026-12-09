@@ -63,6 +63,12 @@
             margin-bottom: 10px;
             color: #0a2e24;
         }
+        
+        /* NEW FIX: Ensure long emails break onto a new line */
+        .email-text {
+            word-break: break-all; 
+            overflow-wrap: anywhere;
+        }
     </style>
 </head>
 
@@ -80,7 +86,7 @@
     <div class="container-fluid p-0">
         <nav class="navbar navbar-expand-lg navbar-dark px-lg-5">
             <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
-                <h1 class="mb-0 text-primary">DUDES</h1>
+                <h1 class="mb-0 text-primary">DUDES Guest House</h1>
             </a>
             <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
                 <span class="navbar-toggler-icon"></span>
@@ -137,12 +143,13 @@
                         <p class="mb-0"><a href="tel:+255773147812" class="text-dark">+255 773 147 812</a></p>
                     </div>
                 </div>
-                <!-- Email -->
+                <!-- Email (FIXED) -->
                 <div class="col-md-4 wow fadeIn" data-wow-delay="0.3s">
                     <div class="contact-icon-box">
                         <i class="fa fa-envelope"></i>
                         <h5>Email Us</h5>
-                        <p class="mb-0"><a href="mailto:dudesguesthouse.lodge@gmail.com" class="text-dark">dudesguesthouse.lodge@gmail.com</a></p>
+                        <!-- Added class "email-text" to allow word break -->
+                        <p class="mb-0 email-text"><a href="mailto:dudesguesthouse.lodge@gmail.com" class="text-dark">dudesguesthouse.lodge@gmail.com</a></p>
                     </div>
                 </div>
                 <!-- Location -->
@@ -274,7 +281,7 @@
                     <h4 class="text-white mb-4">Get in Touch</h4>
                     <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Jambiani, Zanzibar, Tanzania</p>
                     <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+255 773 147 812</p>
-                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>dudesguesthouse.lodge@gmail.com</p>
+                    <p class="mb-2 email-text"><i class="fa fa-envelope me-3"></i>dudesguesthouse.lodge@gmail.com</p>
                     <div class="d-flex pt-2">
                         <a class="btn btn-square btn-primary me-2" href="https://www.facebook.com/share/1LPcGm2HFa/" target="_blank" rel="noopener noreferrer" title="Follow us on Facebook"><i class="fab fa-facebook-f"></i></a>
                         <a class="btn btn-square btn-primary me-2" href="https://www.instagram.com/p/DgUxZjXNa2Q/?hvrq=eXpmNjU2cDhiOXhq" target="_blank" rel="noopener noreferrer" title="View our Instagram Post"><i class="fab fa-instagram"></i></a>
